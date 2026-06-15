@@ -6,6 +6,8 @@ export const metadata = {
     "Tallahassee junk removal, moving help, bulky pickup, and cleanout service for homes, rentals, and local businesses.",
 };
 
+
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
